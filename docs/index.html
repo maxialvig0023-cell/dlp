@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="description" content="Unofficial 15-minute wait forecasts for the two Disneyland Paris parks, updated from live waits.">
+<title>Paris park waits</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2310243f'/><path d='M16 8v8l5 4' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="board">
+  <div class="wrap">
+    <div class="top"><h1>Paris park waits</h1><p id="status" class="status" role="status">Loading…</p></div>
+    <nav class="tabs" aria-label="Sections">
+      <button data-tab="plan" aria-pressed="true">Forecast</button>
+      <button data-tab="past" aria-pressed="false">Past days</button>
+      <button data-tab="about" aria-pressed="false">Accuracy</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="plan">
+    <div id="days" class="days" role="group" aria-label="Day"></div>
+    <p id="context" class="context"></p>
+    <div class="clock">
+      <div class="clock-row">
+        <button id="earlier" aria-label="15 minutes earlier">−</button>
+        <output id="time" for="slider">–</output>
+        <button id="later" aria-label="15 minutes later">+</button>
+      </div>
+      <input id="slider" type="range" step="1" aria-label="Time of day, Paris time">
+      <div class="note-row"><p id="timenote" class="note"></p><button id="now" class="now" hidden>Back to now</button></div>
+    </div>
+    <div class="filters">
+      <label>Park <select id="park"><option value="">Both parks</option></select></label>
+      <label>Order <select id="sort">
+        <option value="busy">Busiest rides first</option>
+        <option value="value">Best time to go first</option>
+        <option value="short">Shortest wait first</option>
+      </select></label>
+    </div>
+    <div class="scale" aria-hidden="true"><span>Wait through the day</span><i></i><b>0</b><span id="scale"></span><b>75+ min</b></div>
+    <ul id="rides" class="rides"></ul>
+    <div id="closed" class="closed"></div>
+  </section>
+
+  <section id="past" hidden>
+    <h2>What the waits really were</h2>
+    <p class="context">Average posted wait in each hour. These are the past days most like the ones in the forecast.</p>
+    <div class="filters"><label>Day <select id="pastday"></select></label></div>
+    <p id="pastinfo" class="context"></p>
+    <div class="scroll"><table id="pasttable" class="heat"></table></div>
+  </section>
+
+  <section id="about" hidden></section>
+</main>
+
+<footer class="wrap">
+  <p>Powered by <a href="https://queue-times.com/">Queue-Times.com</a> and <a href="https://themeparks.wiki">ThemeParks.wiki</a>. Weather by <a href="https://open-meteo.com/">Open-Meteo</a>.</p>
+  <p>Unofficial. Not connected to Disney. All times are Paris time.</p>
+</footer>
+<div id="tip" class="tip" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

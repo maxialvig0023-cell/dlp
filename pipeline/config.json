@@ -1,0 +1,23 @@
+{
+  "archive_url": "https://raw.githubusercontent.com/danishdynamite/disneyland-paris-wait-times/master/data/wait_times.csv",
+  "parks": [
+    {"name": "Disneyland Park", "id": "dae968d5-630d-4719-8b06-3d107e944401"},
+    {"name": "Disney Adventure World", "id": "ca888437-ebb4-4d50-aed2-d227f7096968"}
+  ],
+  "first_day": "2026-08-21",
+  "holidays": [
+    ["2026-07-04", "2026-08-31", "Summer holidays"],
+    ["2026-10-17", "2026-11-01", "Autumn holidays"],
+    ["2026-12-19", "2027-01-03", "Christmas holidays"],
+    ["2027-02-06", "2027-02-21", "Winter holidays"]
+  ],
+  "not_queues": "Single Rider|Railroad|Meet |Pavilion|Playground|Beach|Adventure Isle|Galleon|Cabane|Passage Enchant|Nautilus|Labyrinth|Main Street Vehicles|Shootin|Starport|Art of Disney|Entry to|Keelboats|Tanière|Riverboat|PhilharMagic",
+  "closures": [
+    {"ride": "Crush's Coaster", "from": "2026-09-07", "to": null, "source": "https://dlptips.com/planning-tips/dlp-closures-refurbs/"},
+    {"ride": "Indiana Jones™ and the Temple of Peril", "from": "2027-01-04", "to": null, "source": "https://dlptips.com/planning-tips/dlp-closures-refurbs/"},
+    {"ride": "La Tanière du Dragon", "from": "2027-01-04", "to": "2027-02-26", "source": "https://dlptips.com/planning-tips/dlp-closures-refurbs/"},
+    {"ride": "Thunder Mesa Riverboat Landing", "from": "2027-01-11", "to": "2027-01-22", "source": "https://dlptips.com/planning-tips/dlp-closures-refurbs/"},
+    {"ride": "Le Carrousel de Lancelot", "from": "2027-01-12", "to": "2027-01-14", "source": "https://dlptips.com/planning-tips/dlp-closures-refurbs/"},
+    {"ride": "Star Wars Hyperspace Mountain", "from": "2027-01-25", "to": "2027-01-26", "source": "https://dlptips.com/planning-tips/dlp-closures-refurbs/"}
+  ]
+}
